@@ -1,0 +1,25 @@
+{
+  "name": "lucas-game",
+  "version": "1.0.0",
+  "description": "A simple kid-friendly top-down 2D cave game built with TypeScript and Phaser 3",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext .ts,.tsx",
+    "format": "prettier --write src/**/*.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.1",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5",
+    "typescript": "^5.4.2",
+    "vite": "^5.1.4"
+  },
+  "dependencies": {
+    "phaser": "^3.70.0"
+  }
+}
